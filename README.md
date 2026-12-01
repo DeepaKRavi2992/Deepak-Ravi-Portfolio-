@@ -38,7 +38,6 @@ Microsoft Azure (AZ-104) · Basic networking / identity (AAD) · Hybrid on-prem 
 ## Career
 
 | Period | Role | 
-|---|---|---|
 | 01-2017 - 01-2018 | C#.NET Full Stack Web Developer  | <br>
 | 02-2018 - 10-2019 | SOFTWARE ENGINEER  | <br>
 | 12-2019 - 05-2020 | Web Developer  | <br>

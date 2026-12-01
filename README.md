@@ -17,23 +17,23 @@
 
 ## Tech stack
 
-- ** Leadership & Delivery 
+- Leadership & Delivery 
 Technical Lead · 8 years · Mentoring & code reviews · Agile / Scrum ownership · Architecture decisions · Cross-team delivery ownership · Stakeholder management
-- **Core Microsoft / .NET
+- Core Microsoft / .NET
 C# · .NET Framework / .NET Core / ASP.NET MVC · Entity Framework / LINQ · REST APIs · Microservices patterns · Design patterns / SOLID · Unit testing (xUnit / NUnit)
 - **SharePoint 2019 On-Prem
 SharePoint 2019 · JSOM · CSOM · Farm solutions / feature deployment · PowerShell for SharePoint · Nintex workflows · Content types / taxonomy / search configuration
-- **Node.js Side
+- Node.js Side
 Node.js · Express · EJS · Axios · REST / GraphQL services · PM2 · NVM · Basic TypeScript
-- **Databases (your strong area – expand it)
+- Databases 
 MS SQL Server · MySQL · Multi-server ownership · High availability / Always On / replication · Performance tuning · Indexing · Backup & recovery · Security / roles · Query optimization · Migration scripts
-- **Frontend
+- Frontend
 HTML5 · CSS3 · Bootstrap · JavaScript · jQuery · Basic modern JS (ES6+) · Responsive design
 - **DevOps / CI-CD / Tools
 Git · GitHub · Azure DevOps / Jenkins · CI/CD pipelines · Visual Studio · Postman · JIRA · IIS / Windows Server administration
-- **Cloud & Certification
+- Cloud & Certification
 Microsoft Azure (AZ-104) · Azure App Services · Azure SQL · Azure Storage · Basic networking / identity (AAD) · Hybrid on-prem + cloud patterns
-- **Architecture 
+- Architecture 
 Solution design · Technical debt management · Security best practices · Observability / logging · Capacity planning · Documentation · Interviewing / hiring support
 
 

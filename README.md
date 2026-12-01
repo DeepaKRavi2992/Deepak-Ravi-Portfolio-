@@ -2,7 +2,7 @@
 
 <h2>Team Lead (Deputy Manager) | Targeting Technical Solution Architect</h2>
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) | [Email](mailto:YOUR-EMAIL) | [Resume (PDF)](LINK-TO-RESUME)
+[LinkedIn](linkedin.com/in/deepak-ravi-69789a1a5) 
 
 ## About
 

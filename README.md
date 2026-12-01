@@ -37,7 +37,10 @@ Microsoft Azure (AZ-104) · Basic networking / identity (AAD) · Hybrid on-prem 
 
 ## Career
 
-| Period | Role | Scope |
+| Period | Role | 
 |---|---|---|
-| YEAR - YEAR | Role title | One generic line on what you built or led |
-| YEAR - present | Team lead | One generic line on team size and kind of work |
+| 01-2017 - 01-2018 | C#.NET Full Stack Web Developer  | 
+| 02-2018 - 10-2019 | SOFTWARE ENGINEER  | 
+| 12-2019 - 05-2020 | Web Developer  | 
+| 07-2020 - 03-2021  | SOFTWARE ENGINEER  | 
+| 03-2021 - Present   | Deputy Manager (Team Lead ) | 

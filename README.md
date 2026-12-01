@@ -21,7 +21,7 @@
 - Core Microsoft / .NET
 C# · .NET Framework / .NET Core / ASP.NET MVC · Entity Framework / LINQ · REST APIs · Microservices patterns · Design patterns / SOLID · Unit testing (xUnit / NUnit).
 - SharePoint 2019 On-Prem
-SharePoint 2019 · JSOM · CSOM · Farm solutions / feature deployment · PowerShell for SharePoint · Nintex workflows · Content types / search configuration.
+SharePoint 2019 · Migration to modern .NET / Nodejs · JSOM · CSOM · Farm solutions / feature deployment · PowerShell for SharePoint · Nintex workflows · Content types / search configuration.
 - Node.js Side
 Node.js · Express · EJS · Axios · REST / GraphQL services · PM2 · NVM · Basic TypeScript.
 - Databases 

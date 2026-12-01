@@ -17,7 +17,7 @@
 
 ## Tech stack
 
-- **Leadership & Delivery 
+- ** Leadership & Delivery 
 Technical Lead · 8 years · Mentoring & code reviews · Agile / Scrum ownership · Architecture decisions · Cross-team delivery ownership · Stakeholder management
 - **Core Microsoft / .NET
 C# · .NET Framework / .NET Core / ASP.NET MVC · Entity Framework / LINQ · REST APIs · Microservices patterns · Design patterns / SOLID · Unit testing (xUnit / NUnit)

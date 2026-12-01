@@ -17,8 +17,7 @@
 
 ## Tech stack
 
-- Leadership & Delivery 
-Technical Lead · 8 years · Mentoring & code reviews · Agile / Scrum ownership · Architecture decisions · Cross-team delivery ownership · Stakeholder management
+
 - Core Microsoft / .NET
 C# · .NET Framework / .NET Core / ASP.NET MVC · Entity Framework / LINQ · REST APIs · Microservices patterns · Design patterns / SOLID · Unit testing (xUnit / NUnit)
 - SharePoint 2019 On-Prem
@@ -33,8 +32,7 @@ HTML5 · CSS3 · Bootstrap · JavaScript · jQuery · Basic modern JS (ES6+) · 
 Git · GitHub ·  Jenkins · CI/CD pipelines · Visual Studio · Postman · JIRA · IIS / Windows Server administration
 - Cloud & Certification
 Microsoft Azure (AZ-104) · Azure App Services · Azure SQL · Azure Storage · Basic networking / identity (AAD) · Hybrid on-prem + cloud patterns
-- Architecture 
-Solution design · Technical debt management · Security best practices · Observability / logging · Capacity planning · Documentation · Interviewing / hiring support
+
 
 
 ## Career

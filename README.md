@@ -19,19 +19,19 @@
 
 
 - Core Microsoft / .NET
-C# · .NET Framework / .NET Core / ASP.NET MVC · Entity Framework / LINQ · REST APIs · Microservices patterns · Design patterns / SOLID · Unit testing (xUnit / NUnit)
+C# · .NET Framework / .NET Core / ASP.NET MVC · Entity Framework / LINQ · REST APIs · Microservices patterns · Design patterns / SOLID · Unit testing (xUnit / NUnit).
 - SharePoint 2019 On-Prem
-SharePoint 2019 · JSOM · CSOM · Farm solutions / feature deployment · PowerShell for SharePoint · Nintex workflows · Content types / search configuration
+SharePoint 2019 · JSOM · CSOM · Farm solutions / feature deployment · PowerShell for SharePoint · Nintex workflows · Content types / search configuration.
 - Node.js Side
-Node.js · Express · EJS · Axios · REST / GraphQL services · PM2 · NVM · Basic TypeScript
+Node.js · Express · EJS · Axios · REST / GraphQL services · PM2 · NVM · Basic TypeScript.
 - Databases 
-MS SQL Server · MySQL · Multi-server ownership · High availability / Always On / replication · Performance tuning · Indexing · Backup & recovery · Security / roles · Query optimization · Migration scripts
+MS SQL Server · MySQL · Multi-server ownership · High availability  · Performance tuning · Indexing · Backup & recovery · Security / roles · Query optimization · Migration scripts.
 - Frontend
-HTML5 · CSS3 · Bootstrap · JavaScript · jQuery · Basic modern JS (ES6+) · Responsive design
+HTML5 · CSS3 · Bootstrap · JavaScript · jQuery · Basic modern JS (ES6+) · Responsive design.
 -  CI-CD / Tools
-Git · GitHub ·  Jenkins · CI/CD pipelines · Visual Studio · Postman · JIRA · IIS / Windows Server administration
+Git · GitHub ·  Jenkins · CI/CD pipelines · Visual Studio · Postman · JIRA · IIS / Windows Server administration.
 - Cloud & Certification
-Microsoft Azure (AZ-104) · Azure App Services · Azure SQL · Azure Storage · Basic networking / identity (AAD) · Hybrid on-prem + cloud patterns
+Microsoft Azure (AZ-104) · Basic networking / identity (AAD) · Hybrid on-prem + cloud patterns.
 
 
 

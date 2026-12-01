@@ -12,7 +12,7 @@
 
 | Certification | Status | Verify |
 |---|---|---|
-| Microsoft Azure Administrator (AZ-104) | Earned | [Verification link]([PASTE-YOUR-MICROSOFT-LEARN-OR-CREDLY-LINK](https://learn.microsoft.com/en-us/users/deepakr-3122/credentials/be72d554b1972d6?ref=https%3A%2F%2Fwww.linkedin.com%2F)) |
+| Microsoft Azure Administrator (AZ-104) | Earned | [Verification link]([(https://learn.microsoft.com/en-us/users/deepakr-3122/credentials/be72d554b1972d6?ref=https%3A%2F%2Fwww.linkedin.com%2F)]) |
 | Next target (for example AZ-305) | In progress | |
 
 ## Tech stack

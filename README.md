@@ -33,7 +33,7 @@ Git · GitHub ·  Jenkins · CI/CD pipelines · Visual Studio · Postman · JIRA
 - Cloud & Certification
 Microsoft Azure (AZ-104) · Basic networking / identity (AAD) · Hybrid on-prem + cloud patterns.
 
-
+<img src="Assets/3stacks.png" alt="Profile Banner" width="100%" />
 
 ## Career
 
